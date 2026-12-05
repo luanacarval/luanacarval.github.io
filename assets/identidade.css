@@ -1,0 +1,56 @@
+/* Nova identidade (dez/2026): tons terrosos, Jost, molduras de linha fina, cantos retos */
+:root{
+  --cream:#ECEAE6;      /* névoa: fundo claro */
+  --sand:#E2DCD3;
+  --white:#F6F4F1;
+  --brick:#5A4535;      /* marrom */
+  --brick-2:#3E3028;    /* café */
+  --gold:#8C6A4C;       /* caramelo */
+  --gold-t:#8C6A4C;
+  --gold-soft:#D9C8B4;
+  --ink:#4A3B30;        /* tinta */
+  --body:#4A3B30;
+  --muted:#7A6758;
+  --line:#CFC5B9;
+  --serif:"Jost",system-ui,sans-serif;
+  --sans:"Jost",system-ui,sans-serif;
+  --radius:0px;
+}
+body{background:var(--cream);color:var(--ink);font-weight:300}
+h1,h2,h3.title{font-family:var(--sans);font-weight:300;text-transform:uppercase;letter-spacing:-.01em;line-height:1.1}
+h1 em,h2 em,h3.title em{font-style:italic;font-weight:700;color:inherit}
+h3,h4{font-weight:500}
+p,li{font-weight:300}
+b,strong{font-weight:600}
+.eyebrow{color:var(--gold);font-weight:500;letter-spacing:.32em}
+
+/* botões retos e discretos */
+.btn{border-radius:0 !important;text-transform:uppercase;letter-spacing:.18em;font-size:.82rem;font-weight:500}
+.btn-brick{background:var(--brick);color:#F4EEE6}
+.btn-brick:hover{background:var(--brick-2)}
+.btn-gold{background:var(--gold);color:#F4EEE6}
+
+/* cantos retos em tudo */
+.arch,.about-photo,.pcard,.stat,.svc,.wcard,.qb,.card,.price,.form-box,.cta-logo,details{border-radius:0 !important}
+
+/* faixas escuras em café/marrom */
+.pain,.qb,.cta,.svc.featured{background:var(--brick-2) !important;color:#F4EEE6}
+.pain h2,.qb h2,.cta h2,.svc.featured h3.title{color:#F4EEE6}
+.pain .eyebrow,.qb .eyebrow,.svc.featured .eyebrow,.contacts small,.copy{color:var(--gold-soft)}
+.pcard{border:1px solid rgba(244,238,230,.4) !important;background:transparent !important}
+.pcard .num,.step .n{font-family:var(--sans);font-weight:300;color:var(--gold)}
+.pain .pcard .num{color:var(--gold-soft)}
+.how{background:var(--sand)}
+.step{border-top:1px solid var(--brick)}
+.stat strong{font-family:var(--sans);font-weight:300;color:var(--brick)}
+.svc,.wcard,.stat{border:1px solid var(--line) !important;background:var(--white) !important}
+.svc.featured{border-color:var(--brick-2) !important}
+.checks li::before{border-radius:0}
+
+/* foto do topo: moldura de linha fina deslocada */
+.hero-visual .arch{box-shadow:none !important;outline:1px solid var(--gold);outline-offset:18px}
+.brand-name{font-family:var(--sans);font-weight:400;letter-spacing:.3em;color:var(--brick)}
+.brand-sub{color:var(--gold)}
+.menu a{color:var(--brick);font-weight:400}
+.faq summary{color:var(--brick);font-weight:500}
+header{background:rgba(236,234,230,.94)}
